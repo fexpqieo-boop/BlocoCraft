@@ -1,0 +1,18 @@
+[package]
+name = "blococraft"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+
+[package.metadata.android]
+package_name = "com.exemplo.blococraft"
+label = "BlocoCraft"
+fullscreen = true
+version_code = 1
+version_name = "0.1.0"
